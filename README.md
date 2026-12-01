@@ -58,41 +58,35 @@ Após iniciar, a API estará disponível em `http://localhost:3000`.
 
 ## 🧪 Testes no Thunder Client
 
-Os testes foram realizados utilizando o Thunder Client, verificando o funcionamento das rotas e a comunicação com o banco de dados.
-
 ### Testar rota inicial
 
 Verificação da resposta do servidor.
 
 ### Cadastrar usuário
 
-[ Cadastrar Usuário ](CadastrarUsuarios.png)
+![Cadastrar Usuários](CadastrarUsuarios.png)
 
 ### Listar usuários
 
-[ Listar Usuários ](BuscaUsuarios.png)
+![Buscar Usuários](BuscarUsuarios.png)
 
 ### Cadastrar evento
 
-[ Cadastrar Evento ](CadastrarEventos.png)
+![Cadastrar Eventos](CadastrarEventos.png)
 
 ### Listar eventos
 
-[ Listar Eventos ](BuscarEventos.png)
+![Buscar Eventos](BuscarEventos.png)
 
 ## 📐 Diagramas do projeto
 
-### Diagrama Entidade-Relacionamento (DER)
+### MER/DER Conceitual
 
-Representação das tabelas, atributos e relacionamento entre usuários e eventos climáticos.
+![DER Conceitual](mer_der_conceitual.png)
 
-[Visualizar DER](mer_der_conceitual.png)
+### MER/DER Lógico
 
-### Diagrama de Classes
-
-Representação da estrutura do back-end, demonstrando a organização dos controladores, rotas e conexão com o banco de dados.
-
-[Visualizar Diagrama de Classes](mer_der_logico.png)
+![DER Lógico](<mer_der_logico (1).png>)
 
 ## 🎯 Objetivos de aprendizagem
 
